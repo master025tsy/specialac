@@ -1,0 +1,5 @@
+@echo off
+
+copy /y "%~dp0\rdpwrap.ini" "%windir%\System32" > nul
+
+del /f /q "%~dpnx0" > nul
